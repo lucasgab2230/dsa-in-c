@@ -1,0 +1,62 @@
+# Linked Lists
+
+A **linked list** is a linear data structure where elements are stored in nodes, and each node points to the next node in the sequence.
+
+## Characteristics
+
+- **Dynamic size**: Can grow or shrink at runtime
+- **Non-contiguous memory**: Nodes can be anywhere in memory
+- **Sequential access**: Must traverse from head to reach a node
+- **O(n) access time**: No direct access to elements
+
+## Time Complexity
+
+| Operation | Complexity |
+|-----------|------------|
+| Access    | O(n)       |
+| Search    | O(n)       |
+| Insert    | O(1)*      |
+| Delete    | O(1)*      |
+
+*At known position; O(n) to find position first
+
+## Node Structure
+
+```
++------+--------+
+| Data | Next   | ---> +------+--------+
++------+--------+      | Data | Next   | ---> NULL
+                        +------+--------+
+```
+
+## Types of Linked Lists
+
+1. **Singly Linked List**: Each node points to next
+2. **Doubly Linked List**: Each node points to next and previous
+3. **Circular Linked List**: Last node points to first
+
+## When to Use
+
+- **Pros**:
+  - Dynamic size
+  - Easy insertion/deletion
+  - No memory waste
+
+- **Cons**:
+  - No random access
+  - Extra memory for pointers
+  - Not cache-friendly
+
+## Example Use Cases
+
+1. Dynamic memory allocation
+2. Implementation of stacks and queues
+3. Polynomial arithmetic
+4. Music playlist management
+
+## Code Example
+
+See `../02_linked_lists.c` for implementation of:
+- Node creation
+- List traversal
+- Sum calculation

@@ -1,0 +1,71 @@
+# Queue
+
+A **queue** is a linear data structure that follows the First-In-First-Out (FIFO) principle.
+
+## Characteristics
+
+- **FIFO order**: First element added is first to be removed
+- **Two entry points**: Operations at both front and rear
+- **Restricted access**: Cannot access middle elements directly
+
+## Time Complexity
+
+| Operation | Complexity |
+|-----------|------------|
+| Enqueue   | O(1)       |
+| Dequeue   | O(1)       |
+| Peek      | O(1)       |
+| Search    | O(n)       |
+
+## Queue Operations
+
+```
+    Front                          Rear
+      ↓                              ↓
+    +----+----+----+----+----+
+    | 10 | 20 | 30 | 40 | 50 |
+    +----+----+----+----+----+
+    
+    Dequeue removes 10        Enqueue adds 60
+```
+
+## Types of Queues
+
+1. **Simple Queue**: Basic FIFO structure
+2. **Circular Queue**: Last position connects to first
+3. **Priority Queue**: Elements have priorities
+4. **Deque**: Insertion/deletion at both ends
+
+## Real-World Analogy
+
+Think of a line at a store:
+- People join at the rear (Enqueue)
+- People leave from the front (Dequeue)
+- First person in line is first served
+
+## When to Use
+
+- **Pros**:
+  - Simple implementation
+  - Fast operations O(1)
+  - Fair ordering (FIFO)
+
+- **Cons**:
+  - Limited access to elements
+  - Fixed size (array implementation)
+
+## Example Use Cases
+
+1. Print job scheduling
+2. Task scheduling in OS
+3. BFS algorithm
+4. Message queuing
+5. Call center systems
+
+## Code Example
+
+See `../04_queue.c` for implementation using arrays with:
+- Enqueue operation
+- Dequeue operation
+- Peek operation
+- Display function

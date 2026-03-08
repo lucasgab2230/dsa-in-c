@@ -1,0 +1,95 @@
+# Searching Algorithms
+
+**Searching** is the process of finding a specific element in a collection.
+
+---
+
+## Linear Search
+
+Sequentially checks each element until target is found or list ends.
+
+### How it works:
+```
+Array: [10, 20, 30, 40, 50]
+Target: 30
+
+Step 1: Check index 0 (10) ≠ 30
+Step 2: Check index 1 (20) ≠ 30
+Step 3: Check index 2 (30) = 30 ✓ Found!
+```
+
+### Time Complexity
+
+| Case      | Complexity |
+|-----------|------------|
+| Best      | O(1)       |
+| Average   | O(n)       |
+| Worst     | O(n)       |
+
+### Characteristics:
+- Works on unsorted data
+- Simple implementation
+- Works on any data structure
+- Slow for large datasets
+
+---
+
+## Binary Search
+
+Repeatedly divides sorted array in half to find target.
+
+### How it works:
+```
+Array: [10, 20, 30, 40, 50, 60, 70]
+Target: 60
+
+Step 1: Mid = 40 → 60 > 40 → Search right half
+Step 2: [50, 60, 70] → Mid = 60 → Found!
+```
+
+### Time Complexity
+
+| Case      | Complexity |
+|-----------|------------|
+| Best      | O(1)       |
+| Average   | O(log n)   |
+| Worst     | O(log n)   |
+
+### Characteristics:
+- Requires sorted data
+- Very efficient for large datasets
+- Divide and conquer approach
+- Can be implemented iteratively or recursively
+
+---
+
+## Comparison
+
+| Feature          | Linear Search    | Binary Search    |
+|------------------|------------------|------------------|
+| Data requirement | Any              | Sorted           |
+| Time complexity  | O(n)             | O(log n)         |
+| Implementation   | Simpler          | Slightly complex |
+| Best for         | Small/unsorted   | Large/sorted     |
+
+---
+
+## When to Use Each
+
+### Linear Search:
+- Unsorted data
+- Small datasets (< 100 elements)
+- Single search operation
+- Simple implementation needed
+
+### Binary Search:
+- Sorted data
+- Large datasets
+- Multiple search operations
+- Performance is critical
+
+## Code Example
+
+See `../07_searching.c` for implementations of:
+- Linear search
+- Binary search (iterative)

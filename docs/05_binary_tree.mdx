@@ -1,0 +1,72 @@
+# Binary Tree
+
+A **binary tree** is a hierarchical data structure where each node has at most two children, referred to as left and right child.
+
+## Characteristics
+
+- **Hierarchical**: Root at top, leaves at bottom
+- **Max 2 children**: Each node can have 0, 1, or 2 children
+- **Recursive structure**: Each subtree is itself a binary tree
+- **O(log n) operations**: In balanced trees
+
+## Time Complexity
+
+| Operation      | Average | Worst |
+|----------------|---------|-------|
+| Search         | O(log n)| O(n)  |
+| Insert         | O(log n)| O(n)  |
+| Delete         | O(log n)| O(n)  |
+| Traversal      | O(n)    | O(n)  |
+
+## Tree Structure
+
+```
+          1          (Root)
+         / \
+        2   3
+       / \ / \
+      4  5 6  7     (Leaves)
+```
+
+## Terminology
+
+- **Root**: Topmost node
+- **Leaf**: Node with no children
+- **Parent**: Node with children
+- **Child**: Node connected below another
+- **Height**: Longest path from root to leaf
+- **Depth**: Distance from root to a node
+
+## Traversal Methods
+
+1. **Inorder** (Left → Root → Right): 4, 2, 5, 1, 6, 3, 7
+2. **Preorder** (Root → Left → Right): 1, 2, 4, 5, 3, 6, 7
+3. **Postorder** (Left → Right → Root): 4, 5, 2, 6, 7, 3, 1
+
+## When to Use
+
+- **Pros**:
+  - Efficient search/insert/delete
+  - Hierarchical representation
+  - Flexible size
+
+- **Cons**:
+  - Can become unbalanced
+  - More complex than arrays
+  - No direct access
+
+## Example Use Cases
+
+1. File system structure
+2. Expression parsing
+3. Decision trees
+4. Huffman coding
+5. Binary search trees
+
+## Code Example
+
+See `../05_binary_tree.c` for implementation including:
+- Node creation
+- Inorder, preorder, postorder traversals
+- Height calculation
+- Node counting

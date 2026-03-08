@@ -1,0 +1,101 @@
+# Data Structures & Algorithms - Documentation Index
+
+Welcome to the comprehensive documentation for Data Structures and Algorithms in C.
+
+## 📚 Topics
+
+| File | Topic | Description |
+|------|-------|-------------|
+| [01_arrays.mdx](./01_arrays.mdx) | Arrays | Fixed-size contiguous memory structure |
+| [02_linked_lists.mdx](./02_linked_lists.mdx) | Linked Lists | Dynamic node-based linear structure |
+| [03_stack.mdx](./03_stack.mdx) | Stack | LIFO (Last-In-First-Out) structure |
+| [04_queue.mdx](./04_queue.mdx) | Queue | FIFO (First-In-First-Out) structure |
+| [05_binary_tree.mdx](./05_binary_tree.mdx) | Binary Tree | Hierarchical structure with max 2 children |
+| [06_sorting.mdx](./06_sorting.mdx) | Sorting | Algorithms for ordering elements |
+| [07_searching.mdx](./07_searching.mdx) | Searching | Algorithms for finding elements |
+| [08_hash_table.mdx](./08_hash_table.mdx) | Hash Table | Key-value pair structure with fast lookup |
+
+---
+
+## 🎯 Quick Reference
+
+### Data Structures Comparison
+
+| Structure | Access | Search | Insert | Delete | Memory |
+|-----------|--------|--------|--------|--------|--------|
+| Array     | O(1)   | O(n)   | O(n)   | O(n)   | O(n)   |
+| Linked List| O(n)  | O(n)   | O(1)*  | O(1)*  | O(n)   |
+| Stack     | O(n)   | O(n)   | O(1)   | O(1)   | O(n)   |
+| Queue     | O(n)   | O(n)   | O(1)   | O(1)   | O(n)   |
+| Binary Tree| O(log n)| O(log n)| O(log n)| O(log n)| O(n) |
+| Hash Table| O(1)   | O(1)   | O(1)   | O(1)   | O(n)   |
+
+*At known position
+
+---
+
+### Algorithm Complexities
+
+#### Sorting
+
+| Algorithm | Best | Average | Worst | Space |
+|-----------|------|---------|-------|-------|
+| Bubble Sort | O(n) | O(n²) | O(n²) | O(1) |
+| Selection Sort | O(n²) | O(n²) | O(n²) | O(1) |
+| Insertion Sort | O(n) | O(n²) | O(n²) | O(1) |
+| Merge Sort | O(n log n) | O(n log n) | O(n log n) | O(n) |
+| Quick Sort | O(n log n) | O(n log n) | O(n²) | O(log n) |
+
+#### Searching
+
+| Algorithm | Best | Average | Worst | Requirement |
+|-----------|------|---------|-------|-------------|
+| Linear Search | O(1) | O(n) | O(n) | None |
+| Binary Search | O(1) | O(log n) | O(log n) | Sorted |
+
+---
+
+## 📁 File Structure
+
+```
+data-structures-algorithms/
+├── docs/
+│   ├── index.mdx
+│   ├── 01_arrays.mdx
+│   ├── 02_linked_lists.mdx
+│   ├── 03_stack.mdx
+│   ├── 04_queue.mdx
+│   ├── 05_binary_tree.mdx
+│   ├── 06_sorting.mdx
+│   ├── 07_searching.mdx
+│   └── 08_hash_table.mdx
+├── 01_arrays.c
+├── 02_linked_lists.c
+├── 03_stack.c
+├── 04_queue.c
+├── 05_binary_tree.c
+├── 06_sorting.c
+├── 07_searching.c
+├── 08_hash_table.c
+└── README.md
+```
+
+---
+
+## 🚀 How to Use This Documentation
+
+1. **Read the `.mdx` file** for theoretical understanding
+2. **Review the `.c` file** for implementation details
+3. **Compile and run** to see the code in action:
+   ```bash
+   gcc filename.c -o output
+   ./output
+   ```
+
+---
+
+## 📖 Additional Resources
+
+- [C Programming Language](https://en.wikipedia.org/wiki/C_(programming_language))
+- [Big O Notation](https://en.wikipedia.org/wiki/Big_O_notation)
+- [Data Structures Handbook](https://www.thedshandbook.com/)

@@ -1,0 +1,63 @@
+# Stack
+
+A **stack** is a linear data structure that follows the Last-In-First-Out (LIFO) principle.
+
+## Characteristics
+
+- **LIFO order**: Last element added is first to be removed
+- **Single entry point**: Operations only at one end (top)
+- **Restricted access**: Cannot access middle elements directly
+
+## Time Complexity
+
+| Operation | Complexity |
+|-----------|------------|
+| Push      | O(1)       |
+| Pop       | O(1)       |
+| Peek      | O(1)       |
+| Search    | O(n)       |
+
+## Stack Operations
+
+```
+    Push 30        Push 20        Push 10        Pop
+    +----+         +----+         +----+         +----+
+    | 30 |         | 20 |         | 10 |  TOP    | 20 |  TOP
+    +----+         +----+         +----+         +----+
+                   | 30 |         | 20 |         | 30 |
+                   +----+         +----+         +----+
+```
+
+## Real-World Analogy
+
+Think of a stack of plates:
+- You add plates on top (Push)
+- You remove plates from top (Pop)
+- You can only see/access the top plate (Peek)
+
+## When to Use
+
+- **Pros**:
+  - Simple implementation
+  - Fast operations O(1)
+  - Memory efficient
+
+- **Cons**:
+  - Limited access to elements
+  - Fixed size (array implementation)
+
+## Example Use Cases
+
+1. Function call stack
+2. Undo/Redo operations
+3. Expression evaluation
+4. Browser history (back button)
+5. Parenthesis matching
+
+## Code Example
+
+See `../03_stack.c` for implementation using arrays with:
+- Push operation
+- Pop operation
+- Peek operation
+- Display function

@@ -1,0 +1,123 @@
+# Hash Table
+
+A **hash table** is a data structure that maps keys to values using a hash function for fast lookups.
+
+## Characteristics
+
+- **Key-Value pairs**: Data stored as (key, value) pairs
+- **Hash function**: Converts keys to array indices
+- **O(1) average**: For insert, delete, and search
+- **Collision handling**: Manages when two keys hash to same index
+
+## Time Complexity
+
+| Operation | Average | Worst  |
+|-----------|---------|--------|
+| Search    | O(1)    | O(n)   |
+| Insert    | O(1)    | O(n)   |
+| Delete    | O(1)    | O(n)   |
+
+---
+
+## Hash Function
+
+A function that converts a key into an index.
+
+### Example:
+```
+Hash Function: h(key) = key % size
+
+For size = 10:
+- h(15) = 15 % 10 = 5
+- h(25) = 25 % 10 = 5
+- h(35) = 35 % 10 = 5
+```
+
+### Good Hash Function Properties:
+1. Deterministic (same key → same index)
+2. Uniform distribution
+3. Fast to compute
+4. Minimizes collisions
+
+---
+
+## Collision Handling
+
+When two keys hash to the same index.
+
+### 1. Linear Probing (Open Addressing)
+
+If collision occurs, find next available slot:
+
+```
+Index:  0   1   2   3   4   5
+        [ ] [ ] [ ] [ ] [ ] [25]
+
+Insert 35 (hashes to 5):
+Index:  0   1   2   3   4   5   6
+        [ ] [ ] [ ] [ ] [ ] [25] [35]
+```
+
+### 2. Chaining
+
+Each index holds a linked list:
+
+```
+Index:  5 → [25] → [35] → [45] → NULL
+```
+
+---
+
+## Hash Table Structure
+
+```
++-------+------------+
+| Index |   Data     |
++-------+------------+
+|   0   | NULL       |
+|   1   | (1, 100)   |
+|   2   | NULL       |
+|   3   | (13, 200)  |
+|   4   | NULL       |
+|   5   | (5, 50)    |
++-------+------------+
+```
+
+---
+
+## When to Use
+
+- **Pros**:
+  - Very fast lookups O(1)
+  - Fast insertions/deletions
+  - Flexible key types
+
+- **Cons**:
+  - Collisions can degrade performance
+  - Not suitable for range queries
+  - Memory overhead
+
+## Example Use Cases
+
+1. Database indexing
+2. Caching (memoization)
+3. Symbol tables in compilers
+4. Associative arrays
+5. Spell checkers
+
+## Load Factor
+
+```
+Load Factor (α) = Number of elements / Table size
+
+- α < 0.7: Good performance
+- α > 0.7: Consider resizing
+```
+
+## Code Example
+
+See `../08_hash_table.c` for implementation with:
+- Hash function
+- Insert with linear probing
+- Search operation
+- Collision handling

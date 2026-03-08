@@ -1,0 +1,54 @@
+# Arrays
+
+An **array** is a collection of elements of the same data type stored in contiguous memory locations.
+
+## Characteristics
+
+- **Fixed size**: Size is defined at compile time
+- **Contiguous memory**: Elements are stored sequentially
+- **Index-based access**: Elements accessed using indices (0 to n-1)
+- **O(1) access time**: Direct access to any element
+
+## Time Complexity
+
+| Operation | Complexity |
+|-----------|------------|
+| Access    | O(1)       |
+| Search    | O(n)       |
+| Insert    | O(n)       |
+| Delete    | O(n)       |
+
+## Memory Layout
+
+```
+Index:    0    1    2    3    4
+Value:   [10] [20] [30] [40] [50]
+Address: 1000 1004 1008 1012 1016
+```
+
+## When to Use
+
+- **Pros**:
+  - Fast access by index
+  - Memory efficient
+  - Simple to implement
+
+- **Cons**:
+  - Fixed size
+  - Insertion/deletion is expensive
+  - Wastes memory if underutilized
+
+## Example Use Cases
+
+1. Storing grades of students
+2. Matrix representations
+3. Lookup tables
+4. Buffer implementations
+
+## Code Example
+
+See `../01_arrays.c` for a complete implementation demonstrating:
+- Array declaration and initialization
+- Traversal
+- Sum calculation
+- Finding maximum and minimum

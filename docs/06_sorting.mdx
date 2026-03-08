@@ -1,0 +1,90 @@
+# Sorting Algorithms
+
+**Sorting** is the process of arranging elements in a specific order (ascending or descending).
+
+## Comparison of Algorithms
+
+| Algorithm      | Best    | Average | Worst   | Space   |
+|----------------|---------|---------|---------|---------|
+| Bubble Sort    | O(n)    | O(n²)   | O(n²)   | O(1)    |
+| Selection Sort | O(n²)   | O(n²)   | O(n²)   | O(1)    |
+| Insertion Sort | O(n)    | O(n²)   | O(n²)   | O(1)    |
+| Merge Sort     | O(nlogn)| O(nlogn)| O(nlogn)| O(n)    |
+| Quick Sort     | O(nlogn)| O(nlogn)| O(n²)   | O(logn) |
+
+---
+
+## Bubble Sort
+
+Repeatedly swaps adjacent elements if they are in wrong order.
+
+### How it works:
+```
+Pass 1: [64, 34, 25, 12] → [34, 25, 12, 64]
+Pass 2: [34, 25, 12, 64] → [25, 12, 34, 64]
+Pass 3: [25, 12, 34, 64] → [12, 25, 34, 64]
+```
+
+### Characteristics:
+- Simple to understand
+- Stable sort
+- In-place algorithm
+- Not efficient for large datasets
+
+---
+
+## Selection Sort
+
+Finds minimum element and places it at the beginning.
+
+### How it works:
+```
+[64, 34, 25, 12] → Find min (12), swap with first
+[12, 34, 25, 64] → Find min from remaining (25)
+[12, 25, 34, 64] → Continue...
+```
+
+### Characteristics:
+- Simple implementation
+- In-place algorithm
+- Not stable
+- Minimizes swaps
+
+---
+
+## Insertion Sort
+
+Builds sorted array one element at a time.
+
+### How it works:
+```
+[64, 34, 25, 12]
+     ↑ Insert 34 → [34, 64, 25, 12]
+               ↑ Insert 25 → [25, 34, 64, 12]
+                           ↑ Insert 12 → [12, 25, 34, 64]
+```
+
+### Characteristics:
+- Efficient for small datasets
+- Stable sort
+- In-place algorithm
+- Good for nearly sorted data
+
+---
+
+## When to Use Each
+
+| Algorithm      | Use Case                                    |
+|----------------|---------------------------------------------|
+| Bubble Sort    | Educational, small arrays                   |
+| Selection Sort | When memory writes are expensive            |
+| Insertion Sort | Small/nearly sorted arrays                  |
+| Merge Sort     | Large datasets, stable sort needed          |
+| Quick Sort     | General purpose, large datasets             |
+
+## Code Example
+
+See `../06_sorting.c` for implementations of:
+- Bubble sort
+- Selection sort
+- Insertion sort
